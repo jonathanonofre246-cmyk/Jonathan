@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Página Web</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+    header {
+      background-color: #1e293b;
+      color: #ffffff;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    main {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    .boton {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.75rem 1.5rem;
+      background-color: #2563eb;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>¡Bienvenido a mi sitio web!</h1>
+    <p>Creado con HTML y CSS</p>
+  </header>
+
+  <main>
+    <h2>Acerca de este proyecto</h2>
+    <p>Este es un ejemplo base para publicar tu página en internet. Puedes editar los textos, colores y secciones según lo que necesites.</p>
+    <a class="boton" href="#contacto">Contáctame</a>
+  </main>
+
+  <footer id="contacto">
+    <p>© 2026 Mi Página Web. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
